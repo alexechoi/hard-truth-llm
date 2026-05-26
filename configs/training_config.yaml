@@ -1,0 +1,35 @@
+# hard-truth-llm training configuration
+# Optimized for Apple Silicon with 16-24GB unified memory
+
+# Base model (4-bit quantized for memory efficiency)
+model: "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit"
+
+# LoRA configuration
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  layers: 16  # Number of layers to fine-tune
+
+# DPO training parameters
+training:
+  learning_rate: 5.0e-5
+  batch_size: 2
+  iterations: 1000
+  warmup_steps: 100
+  grad_checkpoint: true  # Reduce memory usage
+  beta: 0.1  # DPO beta — controls strength of preference signal
+
+# Data
+data:
+  train: "data/train.jsonl"
+  valid: "data/valid.jsonl"
+  test: "data/test.jsonl"
+
+# Output
+output:
+  adapter_dir: "models/adapters"
+  merged_dir: "models/merged"
+
+# Seed for reproducibility
+seed: 42

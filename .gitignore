@@ -1,0 +1,39 @@
+# Data (generated/downloaded locally)
+data/
+!data/.gitkeep
+!data/sample.jsonl
+
+# Models (too large for git)
+models/base/
+models/merged/
+models/adapters/*.safetensors
+models/adapters/*.npz
+
+# Eval results
+eval/results/
+!eval/results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.gguf
+Modelfile
