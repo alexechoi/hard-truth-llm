@@ -1,7 +1,7 @@
 # Data (generated/downloaded locally)
-data/
-!data/.gitkeep
+data/*.jsonl
 !data/sample.jsonl
+data/raw/
 
 # Models (too large for git)
 models/base/
@@ -10,8 +10,8 @@ models/adapters/*.safetensors
 models/adapters/*.npz
 
 # Eval results
-eval/results/
-!eval/results/.gitkeep
+eval/results/*.md
+eval/results/*.json
 
 # Python
 __pycache__/
