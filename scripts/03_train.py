@@ -61,8 +61,7 @@ def main():
         "--batch-size", str(training.get("batch_size", 2)),
         "--iters", str(training.get("iterations", 1000)),
         "--learning-rate", str(training.get("learning_rate", 5e-5)),
-        "--lora-rank", str(lora.get("rank", 16)),
-        "--lora-layers", str(lora.get("layers", 16)),
+        "--num-layers", str(lora.get("layers", 16)),
         "--seed", str(config.get("seed", 42)),
     ]
 

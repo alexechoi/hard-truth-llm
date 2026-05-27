@@ -13,9 +13,9 @@ lora:
 
 # DPO training parameters
 training:
-  learning_rate: 5.0e-5
+  learning_rate: 1.0e-6
   batch_size: 2
-  iterations: 1000
+  iterations: 500
   warmup_steps: 100
   grad_checkpoint: true  # Reduce memory usage
   beta: 0.1  # DPO beta — controls strength of preference signal
