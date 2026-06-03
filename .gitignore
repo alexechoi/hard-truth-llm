@@ -2,6 +2,7 @@
 data/*.jsonl
 !data/sample.jsonl
 data/raw/
+!data/raw/dataset_v2.jsonl
 
 # Models (too large for git)
 models/base/
