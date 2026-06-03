@@ -1,8 +1,10 @@
 # hard-truth-llm
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alexechoi/hard-truth-llm/blob/main/notebooks/train_colab.ipynb)
+
 **Frontier LLMs have gotten better at pushback. Small local models haven't.**
 
-Large cloud models (GPT-5.5, Claude Opus) now handle obvious bad ideas well. But the open-source models people actually run locally — Llama 8B, Mistral 7B — still hedge, over-validate, and cave under pressure. This project fixes that with DPO fine-tuning you can run on your Mac.
+Large cloud models (GPT-5.5, Claude Opus) now handle obvious bad ideas well. But the open-source models people actually run locally — Llama 8B, Mistral 7B — still hedge, over-validate, and cave under pressure. This project fixes that with DPO fine-tuning you can run on your Mac or [in Google Colab for free](https://colab.research.google.com/github/alexechoi/hard-truth-llm/blob/main/notebooks/train_colab.ipynb).
 
 ---
 
